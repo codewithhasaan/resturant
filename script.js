@@ -1,11 +1,5 @@
-/* ==========================================================
-   Quick Bite Restaurant - Application Logic
-   Web Technologies, Assignment #4
-   ========================================================== */
 
 "use strict";
-
-/* ---------- 1. Data: menu stored as an array of objects ---------- */
 const MENU = [
   {
     category: "Burger", icon: "🍔",
